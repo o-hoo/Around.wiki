@@ -45,6 +45,8 @@
 If you want to reload NodeJS server when any files are changed, you need [nodemon](https://github.com/remy/nodemon).
 
     $ npm install -g nodemon
+
+
     $ nodemon ./bin/www
 or
 
