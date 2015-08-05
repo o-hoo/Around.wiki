@@ -38,7 +38,7 @@
 
 
 ## Run server!
-If you want to reload NodeJS server when any files are changed, you need [nodemon](https://github.com/remy/nodemon).
+If you want to reload NodeJS server automatically when any files are changed, you need [nodemon](https://github.com/remy/nodemon).
 
     $ npm install -g nodemon
 
